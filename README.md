@@ -134,3 +134,9 @@ docs/                 architecture and operations runbook
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+## Acknowledgements
+
+Forked and maintained by: My Huyen Bube-Vo
