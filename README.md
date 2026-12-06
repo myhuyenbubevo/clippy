@@ -134,23 +134,9 @@ docs/                 architecture and operations runbook
 ## License
 
 MIT, see [LICENSE](LICENSE).
- 
----
- 
-## Acknowledgements
- 
-Forked and maintained by: YOUR_NAME
- 
----
- 
-## Acknowledgements
- 
-Forked and maintained by: YOUR_NAME
-cat >> README.md << 'EOF'
- 
----
- 
-## Acknowledgements
- 
-Forked and maintained by: My Huyen Bube-Vo
 
+---
+
+## Acknowledgements
+
+Forked and maintained by: My Huyen Bube-Vo
